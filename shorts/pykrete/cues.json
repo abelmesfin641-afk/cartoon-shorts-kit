@@ -1,0 +1,296 @@
+[
+ {
+  "f": 0,
+  "sfx": "impact deep thud",
+  "db": -8
+ },
+ {
+  "f": 9,
+  "sfx": "whoosh fast",
+  "db": -15
+ },
+ {
+  "f": 65,
+  "sfx": "clipboard wood tick",
+  "db": -18
+ },
+ {
+  "f": 122,
+  "sfx": "plane prop drone",
+  "db": -14,
+  "max": 2.4
+ },
+ {
+  "f": 152,
+  "sfx": "sea wind cold",
+  "db": -17
+ },
+ {
+  "f": 172,
+  "sfx": "ship horn low",
+  "db": -12
+ },
+ {
+  "f": 230,
+  "sfx": "water surge",
+  "db": -8,
+  "max": 2
+ },
+ {
+  "f": 246,
+  "sfx": "paper unroll",
+  "db": -14
+ },
+ {
+  "f": 260,
+  "sfx": "hat lift cloth",
+  "db": -18
+ },
+ {
+  "f": 324,
+  "sfx": "wood knock",
+  "db": -13
+ },
+ {
+  "f": 333,
+  "sfx": "coat slap",
+  "db": -15
+ },
+ {
+  "f": 376,
+  "sfx": "lantern flick",
+  "db": -18
+ },
+ {
+  "f": 432,
+  "sfx": "wood stir water",
+  "db": -14,
+  "max": 2.2
+ },
+ {
+  "f": 458,
+  "sfx": "water swirl",
+  "db": -17,
+  "max": 1.6
+ },
+ {
+  "f": 459,
+  "sfx": "barrel slosh",
+  "db": -18
+ },
+ {
+  "f": 469,
+  "sfx": "hen cluck soft",
+  "db": -20
+ },
+ {
+  "f": 479,
+  "sfx": "water shiver",
+  "db": -17
+ },
+ {
+  "f": 491,
+  "sfx": "ice knock small",
+  "db": -18
+ },
+ {
+  "f": 502,
+  "sfx": "water plop",
+  "db": -13
+ },
+ {
+  "f": 531,
+  "sfx": "boot ice thud",
+  "db": -9
+ },
+ {
+  "f": 559,
+  "sfx": "pipe clatter",
+  "db": -16
+ },
+ {
+  "f": 559,
+  "sfx": "bandage cloth",
+  "db": -18
+ },
+ {
+  "f": 569,
+  "sfx": "axe swing",
+  "db": -13
+ },
+ {
+  "f": 584,
+  "sfx": "axe ice hit",
+  "db": -8
+ },
+ {
+  "f": 590,
+  "sfx": "hammer swing",
+  "db": -13
+ },
+ {
+  "f": 603,
+  "sfx": "hammer ice ring",
+  "db": -8
+ },
+ {
+  "f": 622,
+  "sfx": "rifle shot crack",
+  "db": -6,
+  "max": 1.6
+ },
+ {
+  "f": 634,
+  "sfx": "snow crunch",
+  "db": -17
+ },
+ {
+  "f": 669,
+  "sfx": "sledge bells",
+  "db": -15
+ },
+ {
+  "f": 722,
+  "sfx": "ice crackle",
+  "db": -18
+ },
+ {
+  "f": 798,
+  "sfx": "single water drip",
+  "db": -15
+ },
+ {
+  "f": 807,
+  "sfx": "gull cry",
+  "db": -17
+ },
+ {
+  "f": 830,
+  "sfx": "wood tick",
+  "db": -17
+ },
+ {
+  "f": 854,
+  "sfx": "cutaway whoosh",
+  "db": -17
+ },
+ {
+  "f": 866,
+  "sfx": "ice settle",
+  "db": -16
+ },
+ {
+  "f": 902,
+  "sfx": "glass ping",
+  "db": -12
+ },
+ {
+  "f": 922,
+  "sfx": "ice crackle",
+  "db": -13
+ },
+ {
+  "f": 942,
+  "sfx": "crack run",
+  "db": -14
+ },
+ {
+  "f": 977,
+  "sfx": "fibre tick",
+  "db": -17
+ },
+ {
+  "f": 985,
+  "sfx": "fibre creak",
+  "db": -15
+ },
+ {
+  "f": 1061,
+  "sfx": "ice groan long",
+  "db": -15,
+  "max": 1.8
+ },
+ {
+  "f": 1064,
+  "sfx": "crack tip tick",
+  "db": -16
+ },
+ {
+  "f": 1084,
+  "sfx": "block settle creak",
+  "db": -18
+ },
+ {
+  "f": 1095,
+  "sfx": "dull thud",
+  "db": -12
+ },
+ {
+  "f": 1119,
+  "sfx": "crack stop thud",
+  "db": -11
+ },
+ {
+  "f": 1137,
+  "sfx": "air soft bed",
+  "db": -20,
+  "max": 2
+ },
+ {
+  "f": 1206,
+  "sfx": "lamp switch",
+  "db": -16
+ },
+ {
+  "f": 1217,
+  "sfx": "bullet ricochet",
+  "db": -6,
+  "max": 1.4
+ },
+ {
+  "f": 1274,
+  "sfx": "canvas tear",
+  "db": -14
+ },
+ {
+  "f": 1291,
+  "sfx": "paper flap large",
+  "db": -13
+ },
+ {
+  "f": 1329,
+  "sfx": "blueprint slide",
+  "db": -17
+ },
+ {
+  "f": 1359,
+  "sfx": "hinge creak metal",
+  "db": -16
+ },
+ {
+  "f": 1391,
+  "sfx": "metal groan",
+  "db": -13
+ },
+ {
+  "f": 1411,
+  "sfx": "whoosh soft",
+  "db": -16
+ },
+ {
+  "f": 1432,
+  "sfx": "pencil tick",
+  "db": -18
+ },
+ {
+  "f": 1452,
+  "sfx": "wind cold bed",
+  "db": -16,
+  "max": 2.6
+ },
+ {
+  "f": 1504,
+  "sfx": "wood clack",
+  "db": -14
+ }
+]
