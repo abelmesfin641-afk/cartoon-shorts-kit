@@ -28,6 +28,9 @@ The block was never built. The shipwright's toe still heals slowly. The last fra
 Compositions: `Pykrete` (with captions), `PykreteNoCaptions` (for `checkers/flaw_scan.py`), `PykreteSkeleton` (the
 skeleton drawn over the characters).
 
+The prepared voice (`voice_en.wav`) is not committed — it is derived, and one command rebuilds it from the take:
+`python audio/voice_prep.py shorts/pykrete/voice_en.mp3 --out shorts/pykrete/voice_en.wav --lang en --text shorts/pykrete/voice_en.txt --speed 1.0 --no-words`
+
 ```
 npm run typecheck                                              # tsc, whole repo
 npx esbuild shorts/pykrete/checks.ts --bundle --platform=node --outfile=out/checks_pykrete.cjs --log-level=error
